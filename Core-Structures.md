@@ -1,4 +1,5 @@
-The following information applies to `Bounds`, `Color32`, `Color`, `Matrix4x4`, `Quaternion`, `Rect`, `Vector2`, `Vector3`, `Vector4`. If you feel that any type is missing and should be added, please submit a bug report!
+The following information applies to the following types: `Bounds`, `Color32`, `Color`, `Matrix4x4`, `Quaternion`, `Rect`, `Vector2`, `Vector3`, `Vector4`. If you feel that any type is missing and should be added, please submit a bug report!
+Avaiable in the development branch
 
 ***
 
