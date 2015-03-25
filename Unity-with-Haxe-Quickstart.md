@@ -4,11 +4,11 @@
 
 1 install flashdevelop and haxe
 NOTE: flashdevelop can automatically install haxe if you like, but you probably will need a recent development build of haxe instead of the stable release build. You can get this from the haxe nightly builds site http://hxbuilds.s3-website-us-east-1.amazonaws.com/builds/haxe/
-1 open a command prompt and run: haxelib hxcs
-1 create a new unity project
-1create a new flashdevelop project of type haxe (empty project) in your unity project directory
-1create a 'libs' subdirectory in the unity project directory
-1copy UnityEditor.dll and UnityEngine.dll from %%UNITY_INSTALL_DIR%%\Editor\Data\Managed (UNITY_INSTALL_DIR is usually C:\Program Files\Unity)
+2 open a command prompt and run: haxelib hxcs
+3 create a new unity project
+4 create a new flashdevelop project of type haxe (empty project) in your unity project directory
+5 create a 'libs' subdirectory in the unity project directory
+6 copy UnityEditor.dll and UnityEngine.dll from %%UNITY_INSTALL_DIR%%\Editor\Data\Managed (UNITY_INSTALL_DIR is usually C:\Program Files\Unity)
 1paste the two dlls into the libs subdirectory you just made in the unity project directory
 1create a 'src' subdirectory in the unity project directory
 1open flashdevelop project properties
