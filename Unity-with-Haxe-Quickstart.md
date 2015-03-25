@@ -2,7 +2,7 @@
 
 ##These instructions are for setting up haxe for use with Unity, but do not include the unihx set of compatibility libraries.
 
-1. install flashdevelop and haxe
+1. install flashdevelop and haxe  
 NOTE: flashdevelop can automatically install haxe if you like, but you probably will need a recent development build of haxe instead of the stable release build. You can get this from the haxe nightly builds site http://hxbuilds.s3-website-us-east-1.amazonaws.com/builds/haxe/
 1. Open a command prompt and run: haxelib hxcs
 1. Create a new unity project
