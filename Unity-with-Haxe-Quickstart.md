@@ -16,15 +16,13 @@ NOTE: flashdevelop can automatically install haxe if you like, but you probably 
 1. On output tab, set output file to YOUR_PROJECT_NAME/Assets (or Assets/Standard Assets if in Unity 4.x)
 1. On classpaths tab, add a classpath that points to the 'src' directory you just made
 1. Go to compiler options tab
-1. Set additional compiler options:
-```
+1. Set additional compiler options:```
 	-net-lib libs/UnityEngine.dll  
 	-net-lib libs/UnityEditor.dll  
 	--macro addGlobalMetadata('*','@:nativeGen')  
-	MyBehaviour``` (<-- name of the class you want to compile)  
+	MyBehaviour (<-- name of the class you want to compile) 
 
-1. Set directives:
-```
+1. Set directives:```
 	no-compilation  
 	unity_std_target=Standard Assets  
 ```
