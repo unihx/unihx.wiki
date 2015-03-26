@@ -24,6 +24,8 @@ NOTE: flashdevelop can automatically install haxe if you like, but you probably 
 1. Set directives:  
 	`no-compilation`  
 	`unity_std_target=Standard Assets`  
+1. Add two text files called gmcs.rsp and smcs.rsp into your YOUR_PROJECT_NAME/Assets directory, with the following contents:  
+`nowarn:0109,0114,0219,0429,0168,0162`
 1. Create the class you want in the src subdirectory of your unity project directory
 1. Compiling in flashDevelop should compile generated C# code into your unity assets directory under a new Assets subfolder named src
 
