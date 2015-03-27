@@ -1,4 +1,4 @@
-#Instructions for setting up Haxe in Unity 5.x (with flashdevelop)
+* #Instructions for setting up Haxe in Unity 5.x (with flashdevelop)
 
 ##These instructions are for setting up haxe for use with Unity, but do not include the unihx set of compatibility libraries.
 
@@ -36,10 +36,10 @@ You can add MonoBehaviour scripts (classes that extend MonoBehavior) that you wr
 
 ##Common errors
 Be careful about the following issues:
-	* setting breakpoints in monodevelop seems to make them go 'pink' and disabled, but this appears to be a side effect of the #line directives inserted into the C# code by the haxe compiler. You can disable these directives by adding a new directive `-D real-position` (just add `real-position` to the Directives in flashdevelop)
-	* haxe does not allow 'look through' of static methods from superclasses, so calling static methods like `GameObject.Destroy` will need to be translated to Object.Destroy
-	* C# generic syntax doesn't work the same in haxe, so `original.GetComponent<Camera>()` needs to be translated to `(original.GetComponent() : Camera)` if it's not being assigned to a variable of type `Camera`
-	* C# arrays `T[]` become `NativeArray<T>` in haxe
+* setting breakpoints in monodevelop seems to make them go 'pink' and disabled, but this appears to be a side effect of the #line directives inserted into the C# code by the haxe compiler. You can disable these directives by adding a new directive `-D real-position` (just add `real-position` to the Directives in flashdevelop)
+* haxe does not allow 'look through' of static methods from superclasses, so calling static methods like `GameObject.Destroy` will need to be translated to Object.Destroy
+* C# generic syntax doesn't work the same in haxe, so `original.GetComponent<Camera>()` needs to be translated to `(original.GetComponent() : Camera)` if it's not being assigned to a variable of type `Camera`
+* C# arrays `T[]` become `NativeArray<T>` in haxe
 
 ##Compiling a DLL	
 If you want to compile your generated C# code to a dll instead, and have that go to the unity assets folder, you can run the unity mono compiler via %%UNITY_INSTALL_DIR%%\Editor\Data\Mono\bin\gmcs.bat  
